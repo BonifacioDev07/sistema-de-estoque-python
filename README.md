@@ -42,7 +42,7 @@ Este projeto permite praticar conceitos como:
 
 ## 👨‍💻 Autor
 
-**Marcos Bonifácio** e **Isaque Ramos**
+**Marcos Bonifácio** e **Isaque Ramos**,
 Estudantes de Ciência da Computação.
 
 ---
